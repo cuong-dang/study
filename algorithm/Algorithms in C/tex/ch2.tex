@@ -86,11 +86,19 @@
 		      implies that $f(N)<c_1\times2$ for all $N>N_0$. Thus, $f(N)$ is $O(2)$ by definition.
 	      \end{proof}
 	\item \begin{enumerate}
-		      \item $f(N) \to O(f(N))$
-		            \begin{proof}
-			            Choose $c_0=2$, but this is only valid for $f(N)>0$ for all $N>N_0$.
-		            \end{proof}
-		      \item $cO(f(N))\to O(f(N))$
+		      \item Choose $c_0=2$, but this is only valid for $f(N)>0$ for all $N>N_0$.
+		      \item Choose $c_1=c\cdot c_0$ and $N_1=N_0$.
+		      \item Choose $c_1=c_0\cdot c$ and $N_1=N_0$.
+		      \item Use $r(N)=f(N)-g(N)$.
+		      \item Choose $c_0=c_1\cdot c_2$ and $N_0=\operatorname{max}(N_1, N_2)$.
+		      \item \begin{align*}
+			            O(f(N)) + O(g(N)) & < c_0f(N) + c_1g(N)
+			            \text{, for some $N>\operatorname{max}(N_0,N_1)$}     \\
+			                              & < c_0c_2g(N) + c_1g(N)
+			            \text{, for some $N>\operatorname{max}(N_0,N_1,N_2)$} \\
+			                              & = (c_0c_2+c_1)g(N)
+		            \end{align*}
+		            Thus, $O(f(N))+O(g(N))=O(g(N))$.
 	      \end{enumerate}
 \end{enumerate}
 \end{document}
