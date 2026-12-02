@@ -100,5 +100,22 @@
 		            \end{align*}
 		            Thus, $O(f(N))+O(g(N))=O(g(N))$.
 	      \end{enumerate}
+	      \setcounter{enumi}{22}
+	\item \begin{proof}
+		      We need to show there exist constants $c_0$ and $N_0$ such that $N\ln N <c_0N^{3/2}$ for
+		      all $N>N_0$. Choose $c_0=1,N_0=4$, we want to show that $N\ln N<N^{3/2}$ for all $N>4$.
+		      Consider $f(N)=\sqrt{N}-\ln N$. $f'(X)=\frac{1}{2\sqrt N}-\frac{1}{N}>0$ for all $N>4$.
+		      $f(4)\approx0.61$. Thus, $f(N)>0$ for all $N>4$. So we have, for all $N>4$,
+		      \begin{align*}
+			      \sqrt N - \ln N & > 0        \\
+			      \sqrt N         & > \ln N    \\
+			      N\sqrt N        & > N\ln N   \\
+			      N^{3/2}         & > N\ln N   \\
+			      N\ln N          & < N^{3/2}.
+		      \end{align*}
+		      Thus, $N\ln N=O(N^{3/2})$ by definition.
+	      \end{proof}
 \end{enumerate}
+
+\subsection{Basic Recurrences}
 \end{document}
