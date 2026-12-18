@@ -715,5 +715,48 @@
 		      \setcounter{enumii}{1}
 		      \item $\frac{1+\sqrt5}{2}$
 	      \end{enumerate}
+	\item \begin{enumerate}
+		      \setcounter{enumii}{1}
+		      \item 0.73908
+	      \end{enumerate}
+	      \setcounter{enumi}{87}
+	\item \begin{proof}
+		      Since $f$ is continuous at $L$, by definition of continuity, $\lim_{x\to L}=f(L)$.
+		      This means that for every $\varepsilon>0$, there exists a $\delta>0$ such that
+		      \[|x-L|<\delta\implies|f(x)-f(L)|<\varepsilon.\]
+		      Furthermore, since $a_n\to L$, by the definition of sequence convergence, for this $
+			      \delta>0$, there exists an integer $N$ such that
+		      \[n>N\implies|a_n-L|<\delta.\]
+		      Combining these two statements, we obtain
+		      \[n>N\implies|f(a_n)-f(L)|<\varepsilon.\]
+		      Therefore, by the definition of sequence convergence,
+		      \[\lim_{n\to\infty}f(a_n)=f(L).\]
+	      \end{proof}
+	\item \begin{proof}
+		      Since $\{b_n\}$ is bounded, there exists a constant $M>0$ such that
+		      \[|b_n|\le M \text{ for all $n$.}\]
+		      Let $\varepsilon>0$. Since $a_n\to0$, by the definition of sequence convergence, there
+		      exists an integer $N$ such that whenever $n>N$,
+		      \[|a_n-0|<\frac{\varepsilon}{M}.\]
+		      Therefore, for all $n>N$, we have
+		      \begin{align*}
+			      |a_n-b_n-0| & = |a_n||b_n|                 \\
+			                  & \le M|a_n|                   \\
+			                  & <M\cdot\frac{\varepsilon}{M} \\
+			                  & =\varepsilon.
+		      \end{align*}
+		      Thus, for every $\varepsilon>0$, there exists an integer $N$ such that
+		      \[n>N\implies|a_nb_n-0|<\varepsilon.\]
+		      By the definition of sequence convergence,
+		      \[\lim_{n\to\infy}a_nb_n=0.\]
+	      \end{proof}
+	\item \begin{enumerate}
+		      \item \begin{align*}
+			            \frac{b^{n+1}-a^{n+1}}{b-a}
+			             & = b^n+ab^{n-1}+a^2b^{n-2}+\cdots+a^n    \\
+			             & <  b^n+b^n+\cdots+b^n \text{ ($n\ge1$)} \\
+			             & = (n+1)b^n.
+		            \end{align*}
+	      \end{enumerate}
 \end{enumerate}
 \end{document}
