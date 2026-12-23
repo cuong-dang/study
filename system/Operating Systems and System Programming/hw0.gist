@@ -1,0 +1,36 @@
+/*
+ * 3.1.1 Total Word Count
+ *
+ * Returns the total amount of words found in infile.
+ * Useful functions: fgetc(), isalpha().
+ */
+int num_words(FILE* infile) {
+  int num_words = 0;
+  int c, len;
+
+  while (true) {
+    len = 0;
+
+    c = fgetc(infile);
+    // Skip non-alpha chars
+    while (isspace(c) || !isalpha(c)) {
+      if (c == EOF) return num_words;
+    };
+    // First alpha char of a potential word
+    while (isalpha(c)) {
+      len++;
+      c = fgetc(infile);
+    }
+
+    if (c == EOF) { // Word at end
+      if (len > 1) num_words++;
+      return num_words;
+    }
+    if (isspace(c)) { // Word
+      if (len > 1) num_words++;
+      continue;
+    }
+  }
+
+  return num_words;
+}
