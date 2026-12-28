@@ -761,5 +761,51 @@
 \end{enumerate}
 
 \subsection{Series}
-
+\begin{theorem*}
+	If the series $\sum_{n=1}^\infty a_n$ is convergent, then $\lim_{n\to\infty}a_n=0$.
+\end{theorem*}
+\begin{proof}
+	Let $s_n=a_1+\cdots+a_n$. Then $a_n=s_n-s_{n-1}$. Since $\sum a_n$ is convergent, the sequence $\{s_n\}$
+	is convergent. Let $\lim_{n\to\infty}s_n=s$. Since $n-1\to\infty$ as $n\to\infty$, we also have
+	$\lim_{n\to\infty}s_{n-1}=s$. Therefore
+	\[\lim_{n\to\infty}a_n=\lim_{n\to\infty}(s_n-s_{n-1})=\lim_{n\to\infty}s_n-\lim_{n\to\infty}s_{n-1}
+		=s-s=0.\]
+\end{proof}
+\subsubsection*{Exercises}
+\begin{enumerate}
+	\setcounter{enumi}{4}
+	\item $s_1=0.5,s_2=0.55,s_3=0.5611,s_4=0.5648$. Convergent.
+	      \setcounter{enumi}{6}
+	\item $s_1=0.8415,s_2=1.7508,s_3=1.8919,s_4=1.1351,s_5=0.1762$. Divergent.
+	      \setcounter{enumi}{8}
+	\item $-2$
+	      \setcounter{enumi}{10}
+	\item $0.4472,1.1543,1.9864,2.8808,3.8093$. Divergent.
+	      \setcounter{enumi}{12}
+	\item $0.5,0.7,0.8,0.8588,0.8973$. Convergent.
+	      \setcounter{enumi}{14}
+	\item \begin{enumerate}
+		      \item Convergent
+		      \item Divergent
+	      \end{enumerate}
+	      \setcounter{enumi}{16}
+	\item Divergent
+	\item 16
+	\item 25/3
+	\item 8/3
+	\item 400/9
+	      \setcounter{enumi}{22}
+	\item 1/7
+	      \setcounter{enumi}{24}
+	\item Divergent
+	      \setcounter{enumi}{26}
+	\item Divergent
+	\item 5/8
+	\item Divergent
+	\item Divergent
+	\item 9
+	\item 7/3
+	\item Divergent
+	\item Divergent
+\end{enumerate}
 \end{document}
